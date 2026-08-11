@@ -1,0 +1,23 @@
+Expression: 3 + 4 * 2
+Tokens: [NUMBER:3, PLUS, NUMBER:4, MULTIPLY, NUMBER:2]
+Result: 11
+
+Expression: (3 + 4) * 2
+Tokens: [LPAREN, NUMBER:3, PLUS, NUMBER:4, RPAREN, MULTIPLY, NUMBER:2]
+Result: 14
+
+Expression: x = 10
+Tokens: [IDENTIFIER:x, ASSIGN, NUMBER:10]
+Variable x assigned value 10
+
+Expression: y = 5
+Tokens: [IDENTIFIER:y, ASSIGN, NUMBER:5]
+Variable y assigned value 5
+
+Expression: x + y * 2
+Tokens: [IDENTIFIER:x, PLUS, IDENTIFIER:y, MULTIPLY, NUMBER:2]
+Result: 20
+
+Expression: ((3 + 5) * 2) - 4 / 2
+Tokens: [LPAREN, LPAREN, NUMBER:3, PLUS, NUMBER:5, RPAREN, MULTIPLY, NUMBER:2, RPAREN, MINUS, NUMBER:4, DIVIDE, NUMBER:2]
+Result: 14
